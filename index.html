@@ -352,17 +352,5 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    const aboutSection = document.getElementById('about');
-    const aboutVideo = document.getElementById('aboutVideo');
-
-    aboutSection.addEventListener('mouseenter', () => {
-      aboutVideo.currentTime = 0;
-      aboutVideo.play().catch(() => {});
-    });
-    aboutSection.addEventListener('mouseleave', () => aboutVideo.pause());
-  </script>
-</body>
+  </body>
 </html>
